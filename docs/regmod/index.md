@@ -35,7 +35,7 @@ Quicklook plots from the regional simulations are available
 
 The full output list is described [here](https://docs.google.com/spreadsheets/d/1UkfNZj6iDPreSL_VHmADgLAw7fWohs31/edit?usp=sharing&ouid=114953017409305087326&rtpof=true&sd=true)
 
-A subset of the complete output (indicated priority in the spreadsheet) is stored on the CANARI GWS here: `/gws/ssde/j25b/canari/shared/regional/priority/<runlist>`
+A subset of the complete output (indicated *priority* in the spreadsheet) is stored on the CANARI GWS here (~50Tb): `/gws/ssde/j25b/canari/shared/regional/priority/<runlist>`
 
 ### Full output on the JASMIN Elastic Tape
 
