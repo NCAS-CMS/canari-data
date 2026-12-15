@@ -16,9 +16,13 @@ Simulations are grouped into batches ("run lists") as follows:
 
 * [CANARI-RM_WindStorms-HIST2](runlists/CANARI-RM_WindStorms-HIST2.txt)
 * [CANARI-RM_WindStorms-SSP370](runlists/CANARI-RM_WindStorms-SSP370.txt)
+* [CANARI-RM_WindStorms-Farrell](runlists/CANARI-RM_WindStorms-Farrell.txt)
 * [CANARI-RM_PrecipStormsUKIR](runlists/CANARI-RM_PrecipStormsUKIR.txt)
+* [CANARI-RM_PrecipStormsUKIR12kmExt](runlists/CANARI-RM_PrecipStormsUKIR12kmExt.txt)
 * [CANARI-RM_PrecipStormsWidespreadFloods](runlists/CANARI-RM_PrecipStormsWidespreadFloods.txt)
 * [CANARI-RM_PrecipStormsSummer](runlists/CANARI-RM_PrecipStormsWidespreadFloods.txt)
+* [CANARI-RM_PrecipStormsCOLs](runlists/CANARI-RM_PrecipStormsCOLs.txt)
+* [CANARI-RM_PrecipStormsCOLsUK](runlists/CANARI-RM_PrecipStormsCOLsUK.txt)
 
 ## Quicklook galleries
 
