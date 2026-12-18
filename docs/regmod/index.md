@@ -16,9 +16,13 @@ Simulations are grouped into batches ("run lists") as follows:
 
 * [CANARI-RM_WindStorms-HIST2](runlists/CANARI-RM_WindStorms-HIST2.txt)
 * [CANARI-RM_WindStorms-SSP370](runlists/CANARI-RM_WindStorms-SSP370.txt)
+* [CANARI-RM_WindStorms-Farrell](runlists/CANARI-RM_WindStorms-Farrell.txt)
 * [CANARI-RM_PrecipStormsUKIR](runlists/CANARI-RM_PrecipStormsUKIR.txt)
+* [CANARI-RM_PrecipStormsUKIR12kmExt](runlists/CANARI-RM_PrecipStormsUKIR12kmExt.txt)
 * [CANARI-RM_PrecipStormsWidespreadFloods](runlists/CANARI-RM_PrecipStormsWidespreadFloods.txt)
 * [CANARI-RM_PrecipStormsSummer](runlists/CANARI-RM_PrecipStormsWidespreadFloods.txt)
+* [CANARI-RM_PrecipStormsCOLs](runlists/CANARI-RM_PrecipStormsCOLs.txt)
+* [CANARI-RM_PrecipStormsCOLsUK](runlists/CANARI-RM_PrecipStormsCOLsUK.txt)
 
 ## Quicklook galleries
 
@@ -31,7 +35,7 @@ Quicklook plots from the regional simulations are available
 
 The full output list is described [here](https://docs.google.com/spreadsheets/d/1UkfNZj6iDPreSL_VHmADgLAw7fWohs31/edit?usp=sharing&ouid=114953017409305087326&rtpof=true&sd=true)
 
-A subset of the complete output (indicated priority in the spreadsheet) is stored on the CANARI GWS here: `/gws/ssde/j25b/canari/shared/regional/priority/<runlist>`
+A subset of the complete output (indicated *priority* in the spreadsheet) is stored on the CANARI GWS here (~50Tb): `/gws/ssde/j25b/canari/shared/regional/priority/<runlist>`
 
 ### Full output on the JASMIN Elastic Tape
 
